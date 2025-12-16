@@ -4,7 +4,6 @@ const Subscription = () => {
   return (
     <div>
         Subscriptionpage
-      
     </div>
   )
 }
